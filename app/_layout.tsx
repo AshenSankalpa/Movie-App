@@ -53,7 +53,7 @@ export default function Layout() {
       {/* Credit text - also hide on splash to keep it clean */}
       {!isSplashScreen && (
         <Text style={{ color: "#94a3b8", textAlign: "center", marginTop: 10, marginBottom: 8 }}>
-          Made by : Samodya Samanini
+          Made by : Ashen Sankalpa
         </Text>
       )}
     </View>
