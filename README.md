@@ -1,50 +1,84 @@
-# Welcome to your Expo app 👋
+# 🎬 Movie App 🍿
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-1B1F23?style=for-the-badge&logo=expo&logoColor=white)
+![Firebase](https://img.shields.io/badge/firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-## Get started
+Welcome to the **Movie App**! This is a modern, cross-platform movie exploration application built with React Native (Expo) and Firebase. Discover new movies, save your favorites, and manage your profile seamlessly.
 
-1. Install dependencies
+## ✨ Features
 
-   ```bash
-   npm install
-   ```
+- **User Authentication:** Secure login and registration using Firebase Auth.
+- **Explore Movies:** Browse through a vast collection of movies.
+- **Favorites:** Save your favorite movies to your personal list.
+- **Profile Management:** Update and manage your user profile.
+- **Cross-Platform:** Runs beautifully on iOS, Android, and Web.
 
-2. Start the app
+## 🚀 Live Demo
 
-   ```bash
-   npx expo start
-   ```
+Check out the live web version of the app here:  
+🔗 **[movieapp.kalvexit.com](https://movieapp.kalvexit.com)**
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🛠️ Tech Stack
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- **Frontend:** React Native, Expo, Expo Router
+- **Backend/Database:** Firebase (Auth, Firestore)
+- **Deployment:** Vercel (Web), Expo (Mobile)
 
-## Get a fresh project
+---
 
-When you're ready, run:
+## 🔑 Default Admin Account
 
+To explore the admin features of the application, you can use the default administrator credentials provided below:
+
+> **Email:** `admin@gmail.com`
+> **Password:** `admin123`
+
+*(Note: Replace the email and password above with your actual default admin credentials before sharing if they are different!)*
+
+---
+
+## 💻 Installation & Setup (Local Development)
+
+To run this project locally, follow these steps:
+
+### 1. Clone the repository
 ```bash
-npm run reset-project
+git clone https://github.com/AshenSankalpa/Movie-App.git
+cd Movie-App
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### 2. Install dependencies
+```bash
+npm install
+```
 
-## Learn more
+### 3. Setup Firebase
+- Create a new project on [Firebase Console](https://console.firebase.google.com/).
+- Enable **Authentication** (Email/Password) and **Firestore Database**.
+- Add a Web App and copy the Firebase configuration.
+- Replace the configuration inside `firebaseconfig.ts` with your own keys.
 
-To learn more about developing your project with Expo, look at the following resources:
+### 4. Run the app
+```bash
+npx expo start
+```
+- Press **`w`** to run in the web browser.
+- Press **`a`** to open in Android Emulator.
+- Press **`i`** to open in iOS Simulator.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+---
 
-## Join the community
+## 👨‍💻 Author
 
-Join our community of developers creating universal apps.
+**Ashen Sankalpa**  
+*Full Stack Developer*
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AshenSankalpa)
+
+---
+
+⭐️ If you like this project, please consider giving it a star on GitHub!
