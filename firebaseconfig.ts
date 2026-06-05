@@ -4,13 +4,13 @@ import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  // Put your Firebase keys here later
-  // apiKey: "YOUR_API_KEY",
-  // authDomain: "YOUR_AUTH_DOMAIN",
-  // projectId: "YOUR_PROJECT_ID",
-  // storageBucket: "YOUR_STORAGE_BUCKET",
-  // messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  // appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyCOsExkG0Z42fDXJH9jbjGZ2Ojl_TUEUvs",
+  authDomain: "movie-app-a9052.firebaseapp.com",
+  projectId: "movie-app-a9052",
+  storageBucket: "movie-app-a9052.firebasestorage.app",
+  messagingSenderId: "733358278265",
+  appId: "1:733358278265:web:b2122d25258cebdcb4b6a8",
+  measurementId: "G-5QRZ9V1P5D"
 };
 
 
